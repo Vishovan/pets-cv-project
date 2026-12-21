@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.env
+.env.*
+data/
+datasets/
+runs/
+resnet/data/
+*.zip
+*.pt
+*.pth
+*.ckpt
